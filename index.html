@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="中文学习中心 - Không gian học tiếng Trung dành cho người học ở mọi cấp độ.">
+  <title>中文学习中心 | Trung tâm học tiếng Trung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#" data-page="home" aria-label="Trang chủ">
+      <span class="brand-mark">文</span>
+      <span><strong>中文学习中心</strong><small>TRUNG TÂM HỌC TIẾNG TRUNG</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <button class="nav-link active" data-page="home">Trang chủ</button>
+      <button class="nav-link" data-page="lessons">Bài giảng</button>
+      <button class="nav-link" data-page="summary">Tổng hợp</button>
+      <button class="nav-link" data-page="practice">Luyện tập</button>
+      <button class="nav-link" data-page="ask">Hỏi đáp</button>
+    </nav>
+    <a class="header-cta" href="#" data-page="practice">Học ngay <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> YOUR CHINESE LEARNING SPACE</div>
+          <h1>Mở cánh cửa<br>đến với <em>tiếng Trung.</em></h1>
+          <p class="hero-desc">Học tiếng Trung theo cách dễ hiểu, có hệ thống và đầy cảm hứng. Bắt đầu từ những kiến thức nhỏ, tiến bộ qua từng ngày.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-page="lessons">Khám phá bài học <span>→</span></button>
+            <button class="btn btn-quiet" data-page="practice">Thử sức ngay <span>↗</span></button>
+          </div>
+          <div class="hero-note"><span class="note-icon">✦</span><span><b>Học tập chủ động</b><small>Kiến thức · Thực hành · Tiến bộ</small></span></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-card">
+            <div class="art-top"><span>学习 · 每一天</span><span class="art-seal">学</span></div>
+            <div class="big-character">学</div>
+            <div class="art-bottom"><span>LEARN</span><span>GROW</span><span>DISCOVER</span></div>
+          </div>
+          <div class="floating-tag tag-one">你好！</div>
+          <div class="floating-tag tag-two">HSK 1 — 6</div>
+          <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div><strong>01</strong><span>Học có lộ trình</span></div>
+        <div><strong>02</strong><span>Kiến thức dễ tra cứu</span></div>
+        <div><strong>03</strong><span>Luyện tập chủ động</span></div>
+        <div><strong>04</strong><span>Học mọi lúc, mọi nơi</span></div>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading"><div><div class="eyebrow">EXPLORE & LEARN</div><h2>Không gian học tập</h2></div><p>Mỗi khu vực được thiết kế để bạn học, ôn tập và thực hành hiệu quả hơn.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-red"><div class="feature-icon">书</div><span class="feature-index">01 / LESSONS</span><h3>Bài giảng</h3><p>Học từ vựng, mẫu câu và tình huống giao tiếp theo chủ đề.</p><button data-page="lessons">Khám phá <b>↗</b></button></article>
+          <article class="feature-card feature-blue"><div class="feature-icon">知</div><span class="feature-index">02 / KNOWLEDGE</span><h3>Tổng hợp kiến thức</h3><p>Hệ thống hóa ngữ pháp, từ vựng và những điểm cần ghi nhớ.</p><button data-page="summary">Khám phá <b>↗</b></button></article>
+          <article class="feature-card feature-green"><div class="feature-icon">练</div><span class="feature-index">03 / PRACTICE</span><h3>Luyện tập</h3><p>Kiểm tra kiến thức bằng các câu hỏi trắc nghiệm ngắn.</p><button data-page="practice">Khám phá <b>↗</b></button></article>
+          <article class="feature-card feature-gold"><div class="feature-icon">问</div><span class="feature-index">04 / Q&A</span><h3>Hỏi đáp</h3><p>Tìm lời giải thích cho những vấn đề thường gặp khi học.</p><button data-page="ask">Khám phá <b>↗</b></button></article>
+        </div>
+      </section>
+      <section class="quote-band"><span class="quote-mark">“</span><div><p>千里之行，始于足下。</p><small>Hành trình nghìn dặm bắt đầu từ một bước chân.</small></div><span class="quote-label">A LITTLE<br>EVERY DAY</span></section>
+    </section>
+
+    <section class="page inner-page" id="page-lessons">
+      <div class="page-intro"><div class="eyebrow">LEARN STEP BY STEP</div><h1>Thư viện <em>bài giảng</em></h1><p>Chọn một bài học để bắt đầu. Nội dung hiện tại là bài mẫu, có thể mở rộng theo giáo trình của bạn.</p></div>
+      <div class="filter-row"><span class="filter-label">CHỦ ĐỀ HỌC TẬP</span><div class="filter-pills"><button class="pill selected" data-filter="all">Tất cả</button><button class="pill" data-filter="basic">Sơ cấp</button><button class="pill" data-filter="daily">Giao tiếp</button></div></div>
+      <div class="lesson-grid">
+        <article class="lesson-card" data-category="basic"><div class="lesson-art lesson-art-red"><span>你好</span><small>01</small></div><div class="lesson-info"><span class="tag">SƠ CẤP · BÀI 01</span><h3>你好！Xin chào</h3><p>Lời chào và cách đáp lại trong giao tiếp cơ bản.</p><button class="text-button" data-lesson="0">Mở bài học <span>→</span></button></div></article>
+        <article class="lesson-card" data-category="basic"><div class="lesson-art lesson-art-blue"><span>你</span><small>02</small></div><div class="lesson-info"><span class="tag">SƠ CẤP · BÀI 02</span><h3>你是哪国人？</h3><p>Hỏi và giới thiệu quốc tịch, quê quán.</p><button class="text-button" data-lesson="1">Mở bài học <span>→</span></button></div></article>
+        <article class="lesson-card" data-category="daily"><div class="lesson-art lesson-art-green"><span>家</span><small>03</small></div><div class="lesson-info"><span class="tag">GIAO TIẾP · BÀI 03</span><h3>我的家人</h3><p>Từ vựng và cách giới thiệu các thành viên gia đình.</p><button class="text-button" data-lesson="2">Mở bài học <span>→</span></button></div></article>
+      </div>
+      <div class="lesson-detail hidden" id="lessonDetail"><button class="close-detail" id="closeLesson">← Quay lại danh sách</button><div id="lessonContent"></div></div>
+    </section>
+
+    <section class="page inner-page" id="page-summary">
+      <div class="page-intro"><div class="eyebrow">KNOWLEDGE NOTES</div><h1>Tổng hợp <em>kiến thức</em></h1><p>Ghi nhớ nhanh những nội dung nền tảng trong tiếng Trung sơ cấp.</p></div>
+      <div class="knowledge-layout">
+        <aside class="knowledge-menu"><button class="knowledge-tab active" data-topic="vocab">Từ vựng cơ bản</button><button class="knowledge-tab" data-topic="pronouns">Đại từ nhân xưng</button><button class="knowledge-tab" data-topic="grammar">Cấu trúc câu</button><button class="knowledge-tab" data-topic="questions">Câu hỏi thường dùng</button></aside>
+        <div class="knowledge-content" id="knowledgeContent"></div>
+      </div>
+    </section>
+
+    <section class="page inner-page" id="page-practice">
+      <div class="page-intro"><div class="eyebrow">TEST YOUR KNOWLEDGE</div><h1>Góc <em>luyện tập</em></h1><p>Chọn đáp án đúng cho mỗi câu hỏi. Kết quả sẽ được tính ngay sau khi bạn hoàn thành.</p></div>
+      <div class="quiz-shell">
+        <div class="quiz-top"><div><span class="tag">BÀI KIỂM TRA NHANH</span><h2>Khởi động kiến thức</h2></div><div class="quiz-count"><strong id="questionNumber">01</strong><span>/ 05</span></div></div>
+        <div class="progress-track"><div class="progress-fill" id="quizProgress"></div></div>
+        <div id="quizArea"></div>
+        <div class="quiz-footer"><span id="quizFeedback">Chọn một đáp án bạn cho là đúng.</span><button class="btn btn-primary" id="nextQuestion" disabled>Câu tiếp theo →</button></div>
+        <div class="quiz-result hidden" id="quizResult"></div>
+      </div>
+    </section>
+
+    <section class="page inner-page" id="page-ask">
+      <div class="page-intro"><div class="eyebrow">ASK & UNDERSTAND</div><h1>Góc <em>hỏi đáp</em></h1><p>Một số câu hỏi thường gặp khi bắt đầu học tiếng Trung.</p></div>
+      <div class="faq-layout"><div class="faq-list">
+        <button class="faq-item"><span><small>01</small><b>Người mới bắt đầu nên học tiếng Trung từ đâu?</b></span><i>＋</i><p>Nên bắt đầu với phát âm và thanh điệu (Pinyin), sau đó học từ vựng, mẫu câu giao tiếp cơ bản và luyện nghe – nói thường xuyên.</p></button>
+        <button class="faq-item"><span><small>02</small><b>Pinyin có vai trò gì?</b></span><i>＋</i><p>Pinyin là hệ thống phiên âm La-tinh giúp người học đọc và phát âm tiếng Trung phổ thông. Đây là công cụ hỗ trợ học phát âm, không thay thế chữ Hán.</p></button>
+        <button class="faq-item"><span><small>03</small><b>Làm thế nào để nhớ chữ Hán lâu hơn?</b></span><i>＋</i><p>Hãy kết hợp nhận diện bộ thủ, phân tích cấu tạo chữ, đặt chữ vào từ ghép và ôn tập cách quãng thay vì chỉ chép lặp lại.</p></button>
+        <button class="faq-item"><span><small>04</small><b>Nên học từ mới như thế nào?</b></span><i>＋</i><p>Học từ mới trong cụm từ và câu hoàn chỉnh; chú ý từ loại, kết hợp từ và ngữ cảnh sử dụng.</p></button>
+      </div><div class="ask-card"><div class="ask-symbol">问</div><span class="tag">YOUR QUESTION</span><h2>Bạn đang thắc mắc điều gì?</h2><p>Ghi lại câu hỏi để lưu trong phiên học này. Chức năng gửi câu hỏi trực tuyến sẽ cần kết nối máy chủ ở phiên bản sau.</p><textarea id="userQuestion" placeholder="Nhập câu hỏi của bạn tại đây..."></textarea><button class="btn btn-primary" id="saveQuestion">Lưu câu hỏi <span>→</span></button><p class="form-message" id="questionMessage" aria-live="polite"></p></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#" data-page="home"><span class="brand-mark">文</span><span><strong>中文学习中心</strong><small>LEARN CHINESE, OPEN YOUR WORLD</small></span></a><span>© <span id="year"></span> 中文学习中心. Học tập mỗi ngày, tiến bộ mỗi ngày.</span><a href="#" data-page="home">Về đầu trang ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
